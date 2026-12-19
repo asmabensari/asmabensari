@@ -1,2 +1,3 @@
 ## Hi there 👋
-[![Discord](https://shields.io)](https://discord.com)
+[![Discord Presence](https://cnrad.dev)](https://discord.com)
+
